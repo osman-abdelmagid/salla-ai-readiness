@@ -1,0 +1,9 @@
+venv/
+*.html
+debug.py
+salla_products.csv
+salla_products.xlsx
+salla_clean.csv
+salla_clean.xlsx
+__pycache__/
+*.pyc
